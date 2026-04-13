@@ -1,0 +1,102 @@
+:root {
+    --bg-color: #101014;
+    --card-bg: #202024;
+    --text-color: #2888CC;
+    --accent: #2F2F35;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--white);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: var(--text-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#squad-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.hero-card {
+    background-color: var(--card-bg);
+    border: 2px solid var(--accent);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.hero-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(69, 140, 233, 0.2);
+}
+
+.hero-card h3 {
+    margin-top: 0;
+    color: var(--text-color);
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 10px;
+}
+
+.hp-bar {
+    font-weight: bold;
+    color: #4ecca3;
+}
+
+.resource-info {
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #95a5a6;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+button {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    flex: 1;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: var(--text-color);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.loading {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 1.2rem;
+}
